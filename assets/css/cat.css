@@ -1478,3 +1478,5 @@ main .block::before { content: ""; position: absolute; top: -1px; left: 0; width
 .publication-foot nav a, .publication-foot .install-link { color: #fff; text-decoration: none; }
 .publication-foot nav a:hover, .publication-foot .install-link:hover { text-decoration: underline; }
 /* ===== end Economist-style finish ===== */
+/* Covers now carry their own masthead and cover lines (December 2026 art) */
+.issue-cover__mast, .issue-cover__lines, .issue-cover > strong { display: none; }

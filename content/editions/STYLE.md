@@ -80,3 +80,9 @@ Every illustration drawn for Agentic AI follows the same rules, so a page of car
 - **Little or no text,** and only where it is the joke (APPROVED, VOTE, $83).
 
 The drawing kit and scenes live outside the repository; each picture is a 1400×934 JPEG under `assets/img/editorial/`, with its description in `agentic-art.js` and `credits.md`. Photographs stay on reported stories, as in the print magazine.
+
+## Covers and illustration finish (December 2026, second pass)
+
+- **Covers** are original illustrations laid out like a news-weekly cover: the red "Agentic AI" masthead box top left; four cover lines (other stories in the issue) with thin rules top right, then the issue's date span in small capitals; the cover line in heavy condensed capitals; a one- or two-line kicker in serif; one bold central image on a strong colour ground. The page no longer overlays its own masthead, so all cover type lives in the image.
+- **Illustrations** sit on a soft vertical gradient with a pale halo behind the subject, light falling from the top left and a fine printed stipple. Prefer muted grounds (lilac, blush, powder blue, sage, peach) with one hot accent, usually red.
+- **Photographs** stay where they show the actual subject (the company, place, product or people in the story). Replace a photo with an illustration when it is only loosely related to the story.
