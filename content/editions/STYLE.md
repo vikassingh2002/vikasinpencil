@@ -67,3 +67,16 @@ Lessons from studying two print issues of a weekly news magazine (August 29th an
 - Chart titles should pun; subtitles must give place, measure and unit; sources carry footnotes for estimates.
 - Add new chart kinds as stories need them: two-panel charts, indexed lines, annotated time series and scatters with labelled outliers.
 - Add a Leader each week, and occasionally a column or a data story built on our own calculation.
+
+## Our own illustrations (December 2026)
+
+Every illustration drawn for Agentic AI follows the same rules, so a page of cards reads as one magazine:
+
+- **One idea, one pun.** Each picture is a single visual metaphor for the headline (a boomerang returning a jacket to an empty chair; graduates queueing at a “No vacancies” door), not a diagram of the story.
+- **One bold ground colour per picture,** chosen from red, mustard, teal, coral, sky, green, purple, lilac, pink or navy, and varied across an issue. No grids or gradients behind the subject.
+- **People and robots doing something.** Stylised figures in suits, with simple faces, varied skin tones and hair; friendly boxy robots. Action beats objects on their own.
+- **Flat shapes with soft depth:** a slightly darker floor, soft ground shadows, a faint vignette and paper grain over everything.
+- **Keep the subject in the middle 16:9 band.** Cards crop to 16:9 and 3:2.
+- **Little or no text,** and only where it is the joke (APPROVED, VOTE, $83).
+
+The drawing kit and scenes live outside the repository; each picture is a 1400×934 JPEG under `assets/img/editorial/`, with its description in `agentic-art.js` and `credits.md`. Photographs stay on reported stories, as in the print magazine.

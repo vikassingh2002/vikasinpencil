@@ -4,14 +4,14 @@
 
 Every article in this issue has its own original flat-colour illustration, drawn in code for Agentic AI (SVG rendered to JPEG). No third-party material is used. Licensed photographs can replace any of them later by changing that article's entry in `assets/js/agentic-art.js`.
 
-- **exploits-20261027**, `exploits-20261027.jpg`: Illustration: Agentic AI. A chain whose middle link has become an open padlock, with a bug crawling on it.
-- **capex-20261029**, `capex-20261029.jpg`: Illustration: Agentic AI. Coins falling into an upturned top hat with a chip on its band.
-- **deference-20261027**, `deference-20261027.jpg`: Illustration: Agentic AI. A robotic thumb pressing down one side of a balance.
-- **biotech-20261027**, `biotech-20261027.jpg`: Illustration: Agentic AI. A flask linked to eleven laboratories.
-- **uprate-20261028**, `uprate-20261028.jpg`: Illustration: Agentic AI. A cooling tower squeezed in a clamp, wired to a server rack.
-- **wallets-20261101**, `wallets-20261101.jpg`: Illustration: Agentic AI. A robot arm reaching for the key to a padlocked wallet.
-- **exits-20261026**, `exits-20261026.jpg`: Illustration: Agentic AI. An open door under an exit sign, beside a box of desk belongings.
-- **leader-20261102**, `leader-20261102.jpg`: Illustration: Agentic AI. A shield sewn from patches, with a needle and thread.
+- **exploits-20261027**, `exploits-20261027.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A chain whose middle link is an open padlock, as a mechanical bug scuttles off with the key.
+- **capex-20261029**, `capex-20261029.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Hands reaching in from every side to drop coins into an upturned top hat with a chip on its band.
+- **deference-20261027**, `deference-20261027.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A metal robotic thumb pressing down one pan of a balance, lifting a small person on the other.
+- **biotech-20261027**, `biotech-20261027.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A lone scientist pouring from a flask whose tubes branch out to eleven smaller laboratories.
+- **uprate-20261028**, `uprate-20261028.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A nuclear cooling tower squeezed in a clamp, its steam piped into a server rack.
+- **wallets-20261101**, `wallets-20261101.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot hand easing a wallet out of a suit’s back pocket.
+- **exits-20261026**, `exits-20261026.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. An employee walks out under an exit sign with a box of belongings as a robot settles into the desk.
+- **leader-20261102**, `leader-20261102.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A shield stitched together from mismatched patches, with a needle and red thread still attached.
 
 Cover: `cover-2026-11-02.jpg`, original illustration drawn in code for Agentic AI: a hanging chain breaking apart in sparks, with figures prying at it on one side and welding it on the other.
 
@@ -77,17 +77,17 @@ Each article has its own image, downloaded from Wikimedia Commons at reduced res
 - **nysafety-20261110**, `nysafety-20261110.jpg`: Photograph: Yb20061462 / Wikimedia Commons (CC BY-SA 3.0). Binghamton University from the air. [Original source](https://commons.wikimedia.org/wiki/File:Binghamton_University_Aerial.JPG). [Licence / usage terms](https://creativecommons.org/licenses/by-sa/3.0).
 - **australia-20261112**, `australia-20261112.jpg`: Photograph: helloquence / Wikimedia Commons (CC0). Colleagues working at laptops; illustrative, not an Australian workplace. [Original source](https://commons.wikimedia.org/wiki/File:Helloquence-61189.jpg). [Licence / usage terms](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
 
-- **reinstated-20261123**, `reinstated-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A black jacket swinging back onto its hanger along a looping arrow.
-- **listing-20261119**, `listing-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A ringing bell above a price line that spikes and falls back towards $83.
-- **astra-20261117**, `astra-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm assembling another robot, beside a dial pointing to High.
-- **iea-20261119**, `iea-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A pylon whose cable passes through an hourglass before reaching a server rack.
-- **agent365-20261117**, `agent365-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A clipboard roster of AI agents, each ticked off except one unidentified shadow.
-- **pacing-20261130**, `pacing-20261130.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A small figure hauling a speedometer needle back from the red zone with a rope.
-- **valiant-20261123**, `valiant-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm writing VP ≠ VNP on a blackboard beside a large question mark.
-- **ship-20261123**, `ship-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm holding a rubber stamp over a page of code marked APPROVED.
-- **hiring-20261123**, `hiring-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Job seekers waiting on a bench outside a door whose vacancy sign has been crossed out.
-- **decart-20261123**, `decart-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A wrench tightening a computer chip that trails speed lines.
-- **starmind-20261125**, `starmind-20261125.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Satellites shaped like server racks orbiting above the Earth.
+- **reinstated-20261123**, `reinstated-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A boomerang carrying a black jacket on a hanger back towards an empty executive chair.
+- **listing-20261119**, `listing-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Tiny investors haul on a giant bell rope that traces a share price spiking and sagging towards $83.
+- **astra-20261117**, `astra-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot tightening the bolts on its own head with a spanner, a dashed outline of a bigger head above it.
+- **iea-20261119**, `iea-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A queue of server racks, plugs trailing, waiting their turn at a single socket on an electricity pylon.
+- **agent365-20261117**, `agent365-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A manager with a clipboard inspects a line of robots wearing ID badges; one, without a badge, is a question mark.
+- **pacing-20261130**, `pacing-20261130.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A man in a suit digs in his heels, hauling on the reins of a rocket.
+- **valiant-20261123**, `valiant-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot unrolls a long proof headed “VP ≠ VNP” for a mathematician, who inspects it with a magnifying glass.
+- **ship-20261123**, `ship-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot stamps APPROVED on a page of code at a desk while its human colleague dozes.
+- **hiring-20261123**, `hiring-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Graduates in mortarboards queue outside a closed door marked “No vacancies”.
+- **decart-20261123**, `decart-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A pit crew tunes a racing car built around a computer chip.
+- **starmind-20261125**, `starmind-20261125.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A satellite built around a server rack, its plug dangling, orbits above the Earth among others like it.
 
 Covers (public-domain artworks via Wikimedia Commons, cropped to the cover shape):
 
