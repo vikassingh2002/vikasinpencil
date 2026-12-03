@@ -1,8 +1,8 @@
 # Publishing the Monday edition
 
-The current issue is dated **2 November 2026**, with a news window of **26 October–2 November** and a knowledge cutoff of **2 November**. It was assembled on its issue date. The next issue date is 9 November. Publication is manual: dates do not automatically create or publish content.
+The current issue is dated **30 November 2026**, with a news window of **23–30 November** and a knowledge cutoff of **30 November**. It and the 23 November issue (window 16–23 November) were assembled retrospectively on 3 December. The next issue date is 7 December. Publication is manual: dates do not automatically create or publish content.
 
-The 2 November issue has eight articles: a lead Briefing (cyber-security), a Leader on the same story, a markets Briefing, a work Explainer and four short analyses, with seven digest updates and six short reads. Its article images and cover are original illustrations drawn in code; licensed photographs can replace any of them by changing the article's entry in `agentic-art.js` (one distinct file per article still applies). It passed `node tools/validate-editions.cjs` before publishing.
+The 30 November issue has seven articles: a lead Briefing (Anthropic’s training delay and legislative proposals), a science Explainer (the claimed VP ≠ VNP proof), four short analyses and a Leader, with seven digest updates. The 23 November issue has a lead Briefing (Nvidia’s 12 days), a markets Briefing (Anthropic’s listing), a technology Explainer (GPT-6.2 Astra’s self-improvement rating), two short analyses and a Leader, with seven digest updates. Article images and covers for both are original illustrations drawn in code, because the photo archives used for earlier issues were not reachable when they were assembled; licensed photographs can replace any of them by changing the article's entry in `agentic-art.js` (one distinct file per article still applies). The blank image for the 16 November Leader was redrawn at the same time. Both issues passed `node tools/validate-editions.cjs` before publishing.
 
 `content/ai-articles.js` contains the edition catalogue, articles and separate news briefs. `assets/js/agentic-art.js` maps each article to one distinct local source image. Each article uses its own image consistently on cards and in the reader. A cover has its own asset and is not borrowed from an article.
 
@@ -17,11 +17,11 @@ The 2 November issue has eight articles: a lead Briefing (cyber-security), a Lea
 
 Stable routes:
 
-- `curiosity.html#weekly/2026-11-02` — fixed issue
-- `curiosity.html#weekly/2026-11-02/science` — issue section
-- `curiosity.html#brief/2026-11-02` — issue news digest
+- `curiosity.html#weekly/2026-11-30` — fixed issue
+- `curiosity.html#weekly/2026-11-30/science` — issue section
+- `curiosity.html#brief/2026-11-30` — issue news digest
 - `curiosity.html#editions` — published edition archive
-- `curiosity.html#a/exploits-20261027` — individual article
+- `curiosity.html#a/pacing-20261130` — individual article
 
 The earlier undated/evergreen draft collection is preserved in `content/archive/ai-background-2026-10-29.js`. It is not loaded as the October 26 issue. Browser and cloud reading data are retained.
 

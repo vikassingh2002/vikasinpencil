@@ -77,6 +77,18 @@ Each article has its own image, downloaded from Wikimedia Commons at reduced res
 - **nysafety-20261110**, `nysafety-20261110.jpg`: Photograph: Yb20061462 / Wikimedia Commons (CC BY-SA 3.0). Binghamton University from the air. [Original source](https://commons.wikimedia.org/wiki/File:Binghamton_University_Aerial.JPG). [Licence / usage terms](https://creativecommons.org/licenses/by-sa/3.0).
 - **australia-20261112**, `australia-20261112.jpg`: Photograph: helloquence / Wikimedia Commons (CC0). Colleagues working at laptops; illustrative, not an Australian workplace. [Original source](https://commons.wikimedia.org/wiki/File:Helloquence-61189.jpg). [Licence / usage terms](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
 
+- **reinstated-20261123**, `reinstated-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A black jacket swinging back onto its hanger along a looping arrow.
+- **listing-20261119**, `listing-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A ringing bell above a price line that spikes and falls back towards $83.
+- **astra-20261117**, `astra-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm assembling another robot, beside a dial pointing to High.
+- **iea-20261119**, `iea-20261119.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A pylon whose cable passes through an hourglass before reaching a server rack.
+- **agent365-20261117**, `agent365-20261117.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A clipboard roster of AI agents, each ticked off except one unidentified shadow.
+- **pacing-20261130**, `pacing-20261130.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A small figure hauling a speedometer needle back from the red zone with a rope.
+- **valiant-20261123**, `valiant-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm writing VP ≠ VNP on a blackboard beside a large question mark.
+- **ship-20261123**, `ship-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A robot arm holding a rubber stamp over a page of code marked APPROVED.
+- **hiring-20261123**, `hiring-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Job seekers waiting on a bench outside a door whose vacancy sign has been crossed out.
+- **decart-20261123**, `decart-20261123.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. A wrench tightening a computer chip that trails speed lines.
+- **starmind-20261125**, `starmind-20261125.jpg`: Illustration: Agentic AI. Original illustration drawn in code; no third-party material. Satellites shaped like server racks orbiting above the Earth.
+
 Covers (public-domain artworks via Wikimedia Commons, cropped to the cover shape):
 
 - `cover-2026-09-28.jpg`: Ferdinand Barth, illustration of Goethe’s The Sorcerer’s Apprentice (1882). Public domain. [Original source](https://commons.wikimedia.org/wiki/File:Tovenaarsleerling_S_Barth.png).
@@ -85,6 +97,8 @@ Covers (public-domain artworks via Wikimedia Commons, cropped to the cover shape
 - `cover-2026-10-19.jpg`: Giovanni Domenico Tiepolo, The Procession of the Trojan Horse into Troy (c. 1760). Public domain. [Original source](https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg).
 - `cover-2026-11-09.jpg`: George Caleb Bingham, The County Election (1852). Public domain. [Original source](https://commons.wikimedia.org/wiki/File:George_Caleb_Bingham_-_The_County_Election_-_44-2001_-_Saint_Louis_Art_Museum.jpg).
 - `cover-2026-11-16.jpg`: J. M. W. Turner, The Fighting Temeraire (1839). Public domain. [Original source](https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg).
+- `cover-2026-11-23.jpg`: Original illustration drawn in code for Agentic AI. A roller-coaster track shaped like a share-price chart, with riders cresting the rebound.
+- `cover-2026-11-30.jpg`: Original illustration drawn in code for Agentic AI. A speed-limit sign with a computer chip at its centre, beside a road to the horizon.
 
 ## Leaders
 

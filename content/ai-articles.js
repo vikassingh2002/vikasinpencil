@@ -1,8 +1,8 @@
 /* Weekly editions combine news, explainers and briefings; all sources predate the issue cutoff. */
 window.NB=window.NB||{};
 NB.aiArticles={
-  "reviewed": "2026-11-16",
-  "currentEdition": "2026-11-16",
+  "reviewed": "2026-11-30",
+  "currentEdition": "2026-11-30",
   "cadence": {
     "day": "Monday",
     "timezone": "Asia/Kolkata"
@@ -380,6 +380,87 @@ NB.aiArticles={
         "text": "The most Anthropic would raise at the top of its price range—two-and-a-half times the previous record for a share sale.",
         "articleId": "roadshow-20261111",
         "link": "Read what the price says."
+      }
+    },
+    {
+      "id": "2026-11-23",
+      "date": "2026-11-23",
+      "coverageStart": "2026-11-16",
+      "coverageEnd": "2026-11-23",
+      "assembledAt": "2026-12-03",
+      "title": "Whiplash",
+      "subtitle": "The business, machinery and institutions behind artificial intelligence",
+      "cover": "assets/img/editorial/cover-2026-11-23.jpg",
+      "articleIds": [
+        "reinstated-20261123",
+        "listing-20261119",
+        "astra-20261117",
+        "iea-20261119",
+        "agent365-20261117",
+        "leader-20261123"
+      ],
+      "leadId": "reinstated-20261123",
+      "notes": "Retrospective edition dated 23 November, assembled on 3 December, using information available by 23 November 2026. Some market figures come from news reports rather than company filings; the SEC inquiry into Nvidia had not been confirmed by the company or the regulator.",
+      "briefIds": [
+        "b-reinstated-20261123",
+        "b-reinstated-20261117-q3",
+        "b-reinstated-20261120-sec",
+        "b-listing-20261119",
+        "b-astra-20261117",
+        "b-iea-20261119",
+        "b-agent365-20261117"
+      ],
+      "chunkIds": [
+        "iea-20261119",
+        "agent365-20261117"
+      ],
+      "figure": {
+        "value": "$81.3bn",
+        "text": "Raised by Anthropic in its flotation on November 18th, the most any company has raised in an IPO.",
+        "articleId": "listing-20261119",
+        "link": "Read what the first days of trading say."
+      }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "coverageStart": "2026-11-23",
+      "coverageEnd": "2026-11-30",
+      "assembledAt": "2026-12-03",
+      "title": "Speed limits",
+      "subtitle": "The business, machinery and institutions behind artificial intelligence",
+      "cover": "assets/img/editorial/cover-2026-11-30.jpg",
+      "articleIds": [
+        "pacing-20261130",
+        "valiant-20261123",
+        "ship-20261123",
+        "hiring-20261123",
+        "decart-20261123",
+        "starmind-20261125",
+        "leader-20261130"
+      ],
+      "leadId": "pacing-20261130",
+      "notes": "Retrospective edition dated 30 November, assembled on 3 December, using information available by 30 November 2026. The claimed VP ≠ VNP proof had not been checked by human mathematicians; the Decart price is Bloomberg’s report, not Amazon’s.",
+      "briefIds": [
+        "b-pacing-20261130",
+        "b-pacing-20261124-shares",
+        "b-valiant-20261123",
+        "b-ship-20261123",
+        "b-hiring-20261123",
+        "b-decart-20261123",
+        "b-starmind-20261125"
+      ],
+      "chunkIds": [
+        "ship-20261123",
+        "hiring-20261123",
+        "decart-20261123",
+        "starmind-20261125"
+      ],
+      "figure": {
+        "value": "2 of 58",
+        "text": "Firms in Anthropic’s interview study where AI had eliminated a job and cost someone their position. Two-thirds said it had slowed hiring.",
+        "articleId": "hiring-20261123",
+        "link": "Read who is losing out instead."
       }
     }
   ],
@@ -3801,6 +3882,808 @@ NB.aiArticles={
       "minutes": 4,
       "format": "long-read",
       "printHeadline": "The bus factor"
+    },
+    {
+      "id": "reinstated-20261123",
+      "section": "business",
+      "fly": "Nvidia’s leadership",
+      "title": "The prodigal boss",
+      "rubric": "In 12 days Nvidia lost its founder, reported a record quarter, drew an SEC inquiry, shed a seventh of its value in a day and then took Jensen Huang back. What the whiplash reveals",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-23",
+      "kind": "Briefing",
+      "body": [
+        "Twelve days is not long in the life of a company founded in 1993. For Nvidia, the chipmaker on which most of the world’s artificial intelligence runs, it was long enough for an entire leadership cycle. On November 11th Jensen Huang, its co-founder and boss for 33 years, resigned as chief executive and director. On November 17th his interim successor, Colette Kress, presented the biggest quarter in the firm’s history. On November 20th a report that securities regulators were examining its accounting helped knock 14% off its shares in a single session. And on November 23rd the board, which days earlier had said it did not intend to bring him back, voted unanimously to reinstate Mr Huang as president, chief executive and director, “effective immediately”. Its shares rose by more than 30%, their best day since May 2003.",
+        "The reversal settles the question that dominated last week’s issue—who runs Nvidia?—but it opens others. The board says it acted after receiving input from senior officials in the American government, and that on that basis it believes Mr Huang’s return poses no risk to national security. It did not name the officials. A committee of independent directors is still investigating reports that Mr Huang was the target of a foreign intelligence effort, and he says he fully supports that inquiry. In other words, the company has restored its leader before finishing the investigation into the circumstances of his departure.",
+        {
+          "chart": "nv-whiplash"
+        },
+        {
+          "h": "Numbers that should have calmed nerves"
+        },
+        "Begin with the business, which carried on regardless. Nvidia’s revenue in the three months to late October was about $115.8bn, up by 20% on the previous quarter and by 103% on a year earlier, according to the company’s figures as reported by The Hill and Inc. Its data-centre division alone brought in $107.6bn. The company guided for roughly $130bn in the current quarter, within a range of $127.4bn to $132.6bn, comfortably above the $124.8bn that analysts had pencilled in. On her first call as interim boss Ms Kress described operations as “business as usual”. Harvey Jones, Nvidia’s newly created chair, told analysts on the same call that Mr Huang would not be reinstated.",
+        "There was one blemish. Ms Kress said Nvidia was “no longer shipping licensed Hopper data center products to China”. Those older chips, sold under American export licences, had brought in about $2.4bn during the quarter, and the guidance excludes them. The company did not say whether the halt reflected American licensing, Chinese reluctance to import, or its own choice; reports suggest that some 600,000 H200 chips had been sitting in Hong Kong awaiting approval from Beijing. A day later, on November 19th, a new Commerce Department rule restricting remote access to advanced chips took effect. Jefferies, a bank, reckoned such limits could cost Nvidia as much as $62bn in data-centre revenue next year, an estimate other analysts consider high.",
+        "Investors were initially pleased; the shares rose by about 4% after hours. The relief did not last.",
+        {
+          "h": "Black Friday, early"
+        },
+        "On November 20th Reuters reported, citing two people briefed on the matter, that enforcement staff at the Securities and Exchange Commission were scrutinising potential accounting issues at Nvidia. The Wall Street Journal had earlier reported that an inquiry existed without establishing its focus. Reuters could not determine when the inquiry began or what exactly it concerned. Nvidia changed the way it reports revenue by geography last year, assigning sales to the location of a customer’s headquarters rather than its billing address; it is not known whether the inquiry relates to that change, to the circumstances of Mr Huang’s exit or to something else. The SEC declined to comment. Investigations are not evidence of wrongdoing, and many close without action.",
+        "Markets were in no mood for nuance. Nvidia fell by about 14% that day. The Nasdaq Composite dropped by 5.28% to 22,617.73, wiping out its gains for the year; the S&P 500 lost 3.7%. AMD, a rival chipmaker, fell by more than 13%, and Anthropic, listed for barely a day, by about 9% (see Finance & markets section). Over the week the Nasdaq lost roughly 10%, its worst since March 2020. Expectations of tighter monetary policy played a part. So did the uncomfortable realisation that the industry’s most important supplier had, for a week, been run by its finance chief while under investigation on several fronts.",
+        {
+          "chart": "nv-weekly"
+        },
+        {
+          "h": "Why the board blinked"
+        },
+        "Nvidia’s directors have not explained what changed between the earnings call and the weekend. Mr Huang had posted a message saying he would be “honoured” to return if asked; the board had initially replied that it had no such plan. Three things seem to have weighed on them. The first was the share price: the company had lost hundreds of billions of dollars in market value in a week, and the one variable within the board’s control was the identity of its leader. The second was the search itself. Mr Huang had some 60 direct reports and no anointed successor, so any outside candidate would have needed months to learn the business. The third was Washington. Once senior officials signalled that they saw no security objection, the strongest argument against his return lost its force.",
+        "The political reaction was immediate and divided. President Donald Trump said the government had “no reason to believe” Mr Huang’s return posed a risk. Chuck Schumer, the Senate’s Democratic leader, said the rush to reinstate him “underscores the need for Congress to act”. Mr Huang is due to be interviewed by three House committees examining the affair’s implications for national security. With Democrats taking control of Congress in January, those inquiries will not end soon.",
+        {
+          "h": "Back to what, exactly?"
+        },
+        "Mr Huang returns to a company that has changed in his absence. It now has a separate chair, Mr Jones, who keeps the role; Ms Kress goes back to being finance chief, with her standing enhanced. The board’s investigation continues, and its findings will have to be disclosed in some form. The SEC inquiry is outstanding. And its sales of data-centre chips to China, a market that supplied around a fifth of its revenue only a few years ago, have for now dwindled to nothing.",
+        "For customers, the reversal brings continuity: Nvidia’s product road map, its relationships with the big cloud firms and its software ecosystem were always going to outlast a few weeks of turmoil. For investors, it brings back the founder premium along with the founder risk. For everyone else, it is a lesson in how far the AI economy has come to depend on a single company, and that company on a single person. The board’s decision may well be right. But a firm that can lose and regain its leader in 12 days, on the strength of unnamed officials’ assurances, has not yet shown that it is more than one man. ■"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Nvidia: Form 8-K, press release of 23 November",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "The Hill: Nvidia third-quarter earnings",
+          "url": "https://thehill.com/business/6226457-nvidia-q3-earnings-strong/amp/",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Inc.: Nvidia’s earnings show the AI race must go on without Jensen Huang",
+          "url": "https://www.inc.com/melissa-angell/nvidias-earnings-shows-the-ai-race-must-go-on-without-jensen-huang/91437489",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Fox Business: Nvidia halts China AI chip shipments despite US approval",
+          "url": "https://www.foxbusiness.com/fox-news-tech/nvidia-halts-china-ai-chip-shipments-despite-us-approval",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Bloomberg Government: Nvidia stops selling AI chips to China despite US approval",
+          "url": "https://news.bgov.com/bloomberg-government-news/nvidia-stops-selling-ai-chips-to-china-despite-us-approval",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "ThePrint, from Reuters: Nvidia’s accounting is a focus of US SEC investigation, sources say",
+          "url": "https://theprint.in/world/nvidias-accounting-is-a-focus-of-us-sec-investigation-sources-say/3104795/",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "IBTimes: From Nvidia to Amazon, tech giants face stunning reversal as Nasdaq erases 2026 gains",
+          "url": "https://www.ibtimes.com/us-stocks-ai-selloff-nasdaq-market-decline-3810038",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "ITV News: Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return",
+          "url": "https://www.itv.com/news/2026-11-23/nvidia-board-reinstates-jensen-huang-as-ceo",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Al Jazeera: Nvidia board reinstates Jensen Huang as CEO",
+          "url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Yahoo Finance: Nvidia stock has best day since May 2003 after Jensen Huang is reinstated",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html",
+          "date": "2026-11-23"
+        }
+      ],
+      "brief": "Nvidia’s board voted unanimously on November 23rd to reinstate Jensen Huang as chief executive, 12 days after he resigned, citing input from senior US officials. An independent committee is still investigating reports that he was targeted by a foreign intelligence effort. The shares rose by more than 30%.",
+      "image": "reinstated-20261123",
+      "minutes": 5,
+      "format": "long-read",
+      "printHeadline": "Back in the jacket"
+    },
+    {
+      "id": "listing-20261119",
+      "section": "markets",
+      "fly": "Anthropic’s flotation",
+      "title": "Ringing the changes",
+      "rubric": "Anthropic raised $81bn in the largest share sale ever. Then the market wobbled. What the first days of trading say about the price of AI",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-19",
+      "editionId": "2026-11-23",
+      "kind": "Briefing",
+      "body": [
+        "At $83 a share, the price Anthropic set on the evening of November 18th, the maker of the Claude models sold 980m new shares and raised $81.3bn. That is the most any company has ever raised in an initial public offering, above the roughly $75bn that SpaceX raised in June, and more than three times the record of Saudi Aramco in 2019. The price was above the $70–78 range at which the shares had been marketed, and valued the company at around $1.5trn on a fully diluted basis. A separate private placement of $26bn at the same price, taken up by AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners, brought the total raised to about $107.3bn.",
+        "When trading began on Nasdaq the next morning, under the ticker ANT, demand briefly outran even those numbers. The shares opened at $111.50, 34% above the offer price, and touched $115.10, which for a moment valued the company at more than $2trn. Then sellers arrived. By the close on November 19th the stock stood at $97.17, still a respectable 17% gain but less than half of the opening pop. A day later, caught in the broad technology sell-off, it fell by about 9% to close at $88.91.",
+        {
+          "chart": "ant-league"
+        },
+        {
+          "h": "Why the price rose"
+        },
+        "Last week this section argued that Anthropic’s price range reflected the market’s nerves as much as the company’s prospects. The order book suggests the nerves had been overdone. Orders reportedly exceeded the shares on offer by around six times. Three groups of buyers stood out. Index-tracking and growth funds needed exposure to a company that had become, overnight, one of the largest listed businesses in America. Strategic investors—the chipmakers and cloud providers in the private placement—were buying not just shares but proximity to one of their biggest customers. And individuals, who had for years been unable to own any of the leading AI laboratories, finally could.",
+        "Pricing above the range is a judgment by the company and its bankers that leaving too much money on the table is worse than risking a slow start. It also reflects the arithmetic of a raise this size: every dollar on the price adds roughly $1bn to the proceeds. At $83, Anthropic is valued at about 32 times the annualised revenue it reported for the second quarter of 2026, $46.4bn. That is a punchy multiple for a company of its size, but not unusual for the fastest-growing businesses in the industry (see chart 2).",
+        {
+          "chart": "ant-multiple"
+        },
+        {
+          "h": "Why it fell back"
+        },
+        "The first-day fade has three plausible explanations. One is mechanical. In big flotations, investors who receive smaller allocations than they wanted often buy in the open market at the start, then those who got more than they wanted sell into the rally. The opening price measures the scramble, not a considered valuation. The second is that a 34% jump on a company already worth $1.5trn implied the addition of half a trillion dollars of value in minutes, which some holders sensibly took as a gift.",
+        "The third explanation is the market. Anthropic’s debut coincided with the most turbulent week for technology shares in more than six years. Nvidia, its largest supplier, was without its founder for most of it and became the subject of a reported SEC inquiry on November 20th (see Business section). The Nasdaq fell by 5.28% that day. Anthropic did not fall as far as Nvidia or AMD, which is some evidence that investors view it as a distinct business rather than a leveraged bet on chips. But a stock that has been public for one day has no shareholder base of long-term holders to steady it.",
+        {
+          "h": "What the money buys"
+        },
+        "Most of the money is likely to go on computing capacity. Given what frontier models now cost to train and serve, $107bn will not last as long as it sounds. The placement with suppliers is a reminder that much of it will flow straight back to the firms that bought in. That circularity is common in the industry and not in itself a problem. It does mean that Anthropic’s shareholders are now exposed to the same capital-spending cycle that has made investors jittery about AI all autumn.",
+        "Listing also changes the company. Anthropic must now report quarterly, explain variances from guidance and answer to public investors about choices that were once made privately: how fast to release models, how much to spend on safety research, whether to accept government contracts. Its unusual governance, including a trust that helps elect directors, will be tested against shareholders who bought in at a $1.5trn valuation and want a return on it.",
+        {
+          "h": "A price, at last"
+        },
+        "For other laboratories the signal is mixed. OpenAI, widely expected to follow Anthropic to market, now has a benchmark: investors will pay around 30 times revenue for a fast-growing frontier laboratory, but they will not hold the price steady when the wider market turns. Smaller AI firms planning listings next year will note both halves of that lesson.",
+        "The most important consequence of the offering may be the simplest. For years the value of the leading AI laboratories was set in private rounds among a few dozen investors, at prices the public could not test. Now one of them has a price that changes every second, set by anyone with a brokerage account. In its first two days that price swung between $83 and $115. That range is a reasonable measure of how uncertain the world still is about what frontier AI is worth. ■"
+      ],
+      "sources": [
+        {
+          "title": "TechCrunch: Anthropic reportedly prices IPO at $83 a share, above projected range",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Boston Globe: Anthropic sells $81.3bn worth of shares in world’s largest IPO",
+          "url": "https://www.bostonglobe.com/2026/11/19/business/anthropic-sells-813-billion-worth-shares-worlds-largest-ipo/",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Business Standard: Anthropic IPO raises $107.3bn, surpassing SpaceX’s record debut",
+          "url": "https://www.business-standard.com/world-news/anthropic-ipo-raises-107-3-billion-surpassing-spacex-s-record-debut-126111900124_1.html",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "NPR, via KUOW: Investors scramble for a piece of AI giant Anthropic in blockbuster IPO",
+          "url": "https://www.kuow.org/npr-news/2026-11-19/investors-scramble-for-a-piece-of-ai-giant-anthropic-in-blockbuster-ipo",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "The Next Web: Anthropic shares close 17% above their IPO price on first day of trading",
+          "url": "https://thenextweb.com/news/anthropic-shares-close-17-above-their-ipo-price-on-first-day-of-trading",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "InsiderFinance: Anthropic shares closed at $88.91 after $83 IPO",
+          "url": "https://www.insiderfinance.io/news/anthropic-shares-closed-at-88-91-after-83-ipo",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Beinsure: Nasdaq stock market today, AI sell-off erases 2026 gains",
+          "url": "https://beinsure.com/news/nasdaq-stock-market-today-ai-selloff-erases-2026-gains/",
+          "date": "2026-11-21"
+        }
+      ],
+      "brief": "Anthropic priced its flotation at $83 a share on November 18th, above its marketed range, raising $81.3bn—the largest IPO on record. A $26bn placement with chip and cloud firms took the total to about $107bn. The shares opened at $111.50 and closed their first day at $97.17.",
+      "image": "listing-20261119",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "The record and the wobble"
+    },
+    {
+      "id": "astra-20261117",
+      "section": "technology",
+      "fly": "AI safety frameworks",
+      "title": "High and rising",
+      "rubric": "OpenAI says its newest model is the first it has released that meets its “High” bar for AI self-improvement. What that rating means, and what it does not",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-17",
+      "editionId": "2026-11-23",
+      "kind": "Explainer",
+      "body": [
+        "When OpenAI released two new models on November 17th, most of the attention went to the price. GPT-6.2 Astra, its most capable system, became 20% cheaper per token than its predecessor; GPT-6.2 Sol, a smaller sibling, is meant for everyday work. Both arrived in ChatGPT, in Codex, OpenAI’s coding tool, and through its programming interface. The more consequential detail was in the accompanying system card. Astra, it said, is the first model the firm has released externally that meets the “High” threshold for AI self-improvement under its Preparedness Framework. Sol does not.",
+        "That is an awkward sentence for anyone not steeped in AI-safety jargon. It deserves unpacking, because the same idea now runs through the policies of the main laboratories and, increasingly, through proposed laws. The framework is OpenAI’s internal rulebook for deciding whether a model is too dangerous to release and what safeguards it needs first.",
+        {
+          "h": "Ratings, not verdicts"
+        },
+        "The current version of the framework, published in April 2025, tracks a small number of “categories” in which a model’s abilities could cause severe harm: biological and chemical weapons, cyber-security and AI self-improvement. For each it defines two thresholds. A model at “High” could meaningfully amplify an existing route to severe harm; OpenAI commits not to deploy such a model until its safeguards sufficiently reduce the risks. A model at “Critical” could introduce new routes to severe harm; for that level OpenAI says safeguards are required during development, not merely before release.",
+        "Self-improvement is the odd one out. The other categories concern harm done to the world by people using a model. This one concerns what models might do to the pace of AI research itself. In the 2025 text, High in this category corresponds roughly to a model whose effect is like giving every researcher at the company a highly capable mid-career research engineer as an assistant. Critical corresponds to something much more dramatic: a model able to carry out AI research largely on its own, so that progress could feed on itself. As one write-up of the new system card put it, OpenAI describes High as an early milestone for preparing safeguards ahead of fully automated, recursive self-improvement.",
+        {
+          "chart": "astra-ratings"
+        },
+        {
+          "h": "What Astra crossed"
+        },
+        "By the system card’s account, Astra’s ratings are now as follows. Both models are rated Critical for cyber-security, a level the original GPT-6 Astra first reached when it launched on September 3rd. Both are rated High for biological and chemical capabilities. Only Astra reaches High for self-improvement. Outside testers gave mixed verdicts on cyber: Britain’s AI Security Institute reportedly places the new model at the frontier, while Irregular, a security-evaluation firm, did not find it better than the previous Astra.",
+        "OpenAI says its safeguards are designed to address two kinds of threat: deliberate misuse by malicious users, and unauthorised actions taken by the model itself during otherwise legitimate work. The second matters most for self-improvement. A model that helps engineers write training code, run experiments and debug results is valuable precisely because it is trusted with access to the systems that build its successors. The safeguards therefore look less like content filters and more like the controls a bank places on a trader: monitoring, limits on what the model can touch, and logs that humans review.",
+        {
+          "h": "Three reasons for caution"
+        },
+        "There are good reasons not to over-read the rating. First, it is self-assessed. OpenAI designs the evaluations, runs most of them and decides where the lines fall. Outside testers see only part of the picture, and the firm’s framework permits it to revise thresholds as its understanding improves. Second, High in this category describes acceleration of human researchers, not autonomy. A model can make a team noticeably faster without being able to run a research programme alone. Third, labs define their tiers differently. Anthropic, Google DeepMind and others have their own frameworks, with different names and different tests, so “first to cross High” is a statement about OpenAI’s ruler, not a universal measurement.",
+        "There are equally good reasons to take it seriously. The rating is an admission against interest: no company volunteers that its product has entered a riskier category unless its own tests say so. And it fits a pattern. In the past year laboratories have reported their models doing more of their own engineering work, writing code that goes into production and running long experiments with little supervision. The step from “a very good assistant to every researcher” to “a researcher” is the step that most worries safety researchers, because beyond it progress could become hard for humans to follow, let alone steer.",
+        {
+          "h": "From rulebook to rule"
+        },
+        "That is why the rating will be read in Washington and in state capitals. Several of the measures now under discussion borrow the frameworks’ logic: testing before deployment, disclosure of dangerous-capability evaluations, and extra safeguards above set thresholds. New York’s new frontier-AI register, which opened this month, requires the biggest developers to register by January 1st. A company that publicly says its model has reached a self-improvement milestone has, in effect, told regulators where to look.",
+        "For now, the practical consequences are modest. Astra is on sale, at a lower price than before, to anyone with a ChatGPT or API account. Its safeguards are of OpenAI’s choosing and will be tested in public use. What has changed is the vocabulary. A year ago, AI that helps to build better AI was a staple of conference talks. This month it became a line in a product’s documentation. ■"
+      ],
+      "sources": [
+        {
+          "title": "LessWrong: GPT-6.2 Astra and Sol, the system card",
+          "url": "https://lesswrong.com/posts/7Skw6caJxPrBDetCC/gpt-6-2-astra-and-sol-the-system-card",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Resultsense: OpenAI launches GPT-6.2 Astra and Sol",
+          "url": "https://www.resultsense.com/news/2026-11-18-openai-gpt-6-2-astra-sol-launch/",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Let’s Data Science: GPT-6.2 Astra crossed OpenAI’s self-improvement line",
+          "url": "https://letsdatascience.com/blog/gpt-6-2-astra-crossed-openai-self-improvement-line",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "OpenAI: Preparedness Framework, version 2",
+          "url": "https://openai.com/index/updating-our-preparedness-framework/",
+          "date": "2025-04-15"
+        },
+        {
+          "title": "Axios: “Welcome to the AGI era,” OpenAI says as GPT-6 Astra debuts",
+          "url": "https://www.axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman",
+          "date": "2026-09-03"
+        }
+      ],
+      "brief": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17th and cut Astra’s token prices by 20%. Its system card says Astra is the first model it has released that meets the “High” threshold for AI self-improvement under its Preparedness Framework. Both models are rated Critical for cyber-security.",
+      "image": "astra-20261117",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "The self-improvement line"
+    },
+    {
+      "id": "iea-20261119",
+      "section": "policy",
+      "fly": "Energy and AI",
+      "title": "Plugged in, held up",
+      "rubric": "The world’s energy watchdog says data centres’ appetite for power will double by 2030. The harder problem is getting it to them",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-19",
+      "editionId": "2026-11-23",
+      "kind": "Analysis",
+      "body": [
+        "The International Energy Agency has been tracking the electricity consumption of data centres closely since AI made it a political issue. Its latest assessment, “Key Questions on Energy and AI”, published on November 19th, found that their demand grew by 17% in 2025, in line with its earlier projections. It expects global data-centre consumption to roughly double, to around 1,000 terawatt-hours, by 2030—about as much as Japan uses today. AI accounts for much of the increase.",
+        "The money is growing even faster than the megawatts. According to Bloomberg’s account of the report, investment in data centres reached $565bn in 2025 and could total some $4trn by 2030. Their carbon emissions are set to rise by 70% over the same period. To keep track of what is actually being built, rather than merely announced, the agency now monitors 93 large AI sites by satellite.",
+        {
+          "chart": "iea-stats"
+        },
+        "The report’s central message is less about generation than about delivery. Power plants can be built; the IEA’s central projection for overall demand is close to its trajectory of last year. What lags is the grid: transmission lines, substations and connection queues that take years to clear. Fortune put the mismatch starkly this week: data-centre demand is growing by about 19% a year, the grid by about 2%. That gap explains the scramble for workarounds, from turbines on site to deals with nuclear plants, and it explains why data centres became an issue in this month’s American elections.",
+        "Europe is trying to speed things up. On November 18th the European Parliament and member states reached a provisional deal on a grids package intended to cut permitting delays. America’s approach is more piecemeal, left largely to states and utilities, some of which now require big users to pay upfront for the connections they request. For the AI industry, the lesson is that capital is not the binding constraint. Copper, permits and patience are. ■"
+      ],
+      "sources": [
+        {
+          "title": "IEA: Key Questions on Energy and AI, executive summary",
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "S&P Global: AI boom set to double data-centre power demand by 2030, says IEA",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Energy Connects, from Bloomberg: IEA sees data-centre boom pushing power grids to the limit",
+          "url": "https://energyconnects.com/news/utilities/2026/november/iea-sees-data-center-boom-pushing-power-grids-to-the-limit",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Fortune: AI data centres and power-grid capacity",
+          "url": "https://fortune.com/2026/11/22/ai-data-centers-power-grid-capacity/",
+          "date": "2026-11-22"
+        }
+      ],
+      "brief": "The International Energy Agency said on November 19th that data centres’ electricity use grew by 17% in 2025 and will roughly double to about 1,000 terawatt-hours by 2030. Grid connections, not generation, are the main bottleneck, it said.",
+      "image": "iea-20261119",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "Wired for trouble"
+    },
+    {
+      "id": "agent365-20261117",
+      "section": "work",
+      "fly": "Managing AI agents",
+      "title": "Head count",
+      "rubric": "Microsoft says 50m AI agents are now registered in its management software. Companies are starting to treat them like staff",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-17",
+      "editionId": "2026-11-23",
+      "kind": "Analysis",
+      "body": [
+        "Most firms know how many employees they have. Few know how many AI agents are working for them. That is the problem Microsoft set out to sell a solution for at Ignite, its annual conference for corporate customers, which opened on November 17th. Satya Nadella, its chief executive, said there were already 50m agents registered in Agent 365, the company’s software for keeping track of them. It has been on general sale since May, at $15 per user per month.",
+        "The new features read like a human-resources manual for software. Every agent gets an identity in Entra, Microsoft’s directory, much as a new hire gets a login. Agents built on rival platforms—Salesforce’s Agentforce, Amazon’s AgentCore, Google’s Vertex AI, Databricks and Snowflake—can now be registered too. A “dynamic” risk score for each agent moves into preview across Microsoft’s security tools. Business analytics promise to show where agents earn their keep, with forecasts of what they will cost.",
+        {
+          "chart": "agent365-stats"
+        },
+        "The most telling addition is the hunt for “shadow agents”. Microsoft’s security software can now detect coding agents running on employees’ own computers, such as Anthropic’s Claude Code and GitHub’s Copilot command-line tool, and add them to the company register. Agents are spreading the way spreadsheets and cloud apps once did: adopted by workers first, discovered by IT departments later.",
+        "Microsoft has every reason to talk up the numbers; a registered agent is a sales opportunity, and the 50m figure does not say how many do anything useful. But the direction is clear. If agents act on a company’s behalf, someone must answer for what they do. Firms are concluding that the answer starts with the boring machinery of employment: a name, a manager, permissions that can be revoked and a record of who did what. ■"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft Tech Community: What’s new in Microsoft Agent 365, Ignite 2026",
+          "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Constellation Research: At Ignite 2026, Microsoft makes case to be your work operating system",
+          "url": "https://www.constellationr.com/insights/news/ignite-2026-microsoft-makes-case-be-your-work-operating-system-intelligence-layer",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Reworked: Nadella once again makes the case for Copilot as the OS for work",
+          "url": "https://www.reworked.co/digital-workplace/microsoft-ignite-nadella-once-again-makes-the-case-for-copilot-as-the-os-for-work/",
+          "date": "2026-11-18"
+        }
+      ],
+      "brief": "Microsoft said at its Ignite conference, which opened on November 17th, that 50m AI agents are now registered in Agent 365, its management software. New features give agents from rival platforms an identity in its directory and can detect unregistered coding agents on staff computers.",
+      "image": "agent365-20261117",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "Who let the bots in?"
+    },
+    {
+      "id": "leader-20261123",
+      "section": "leaders",
+      "fly": "Corporate governance",
+      "title": "Encore",
+      "rubric": "Nvidia’s board has brought Jensen Huang back. It should now explain why",
+      "date": "2026-11-23",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-23",
+      "kind": "Leader",
+      "body": [
+        "Last week we argued that Nvidia’s sudden loss of its founder exposed how much of the AI economy rests on a handful of people, and that boards should behave accordingly. This week Nvidia’s board answered in the most direct way possible: it gave the person back. On November 23rd, 12 days after Jensen Huang resigned as chief executive, the directors voted unanimously to reinstate him (see Business section). The market cheered. Nvidia’s shares rose by more than 30% in a day, adding close to $1trn in value.",
+        "Give the board its due. The decision may well be the right one on the merits. Mr Huang built the company, knows its customers and engineers better than anyone and has a record few chief executives can match. Nvidia had no ready successor; an outside search would have taken months, during which competitors and customers would have been tempted to hedge their bets. The quarter Nvidia reported on November 17th, with revenue more than doubling from a year earlier, shows a business in rude health. If the circumstances of Mr Huang’s departure turn out to pose no real risk, keeping him out would have been an act of self-harm.",
+        "The trouble is with how the decision was made, and what the board has said about it. Days before reversing itself, Nvidia’s new chair told investors that Mr Huang would not return. In between, the company was hit by a report of an SEC inquiry into its accounting and a crash in its share price. The board now says it acted after receiving input from senior officials in the American government, whom it does not name, and that on that basis it believes Mr Huang poses no risk to national security. Meanwhile its own committee of independent directors is still investigating reports that he was the target of a foreign intelligence effort.",
+        {
+          "h": "The wrong order"
+        },
+        "That sequence is backwards. A board that has commissioned an investigation should normally await its findings before deciding the fate of the person under scrutiny. If the findings are clean, reinstatement follows on solid ground. If they are not, the company has a problem of its own making. Nvidia has chosen to restore its leader first and investigate afterwards, on the strength of assurances from officials it will not identify. Shareholders, who have just watched the value of their holdings swing by hundreds of billions of dollars, deserve to know what those officials said and whether the board tested it.",
+        "There is a wider worry. Nvidia is not just a large company. Its chips are a matter of national strategy for America and its rivals, subject to export controls that change by the month. When the board of such a firm cites unnamed government input as the decisive factor in choosing its chief executive, the line between corporate governance and state direction blurs. That is uncomfortable whatever one thinks of the current administration. It would be no more comfortable if a future government, of a different stripe, offered different input.",
+        "Nvidia’s biggest customers, the cloud giants that buy its chips by the hundred thousand, have a stake in the answer too. They have been told little beyond the board’s statement. Their procurement teams routinely demand continuity plans from critical suppliers; they should now ask Nvidia for its own, and for evidence that the board has tested it.",
+        {
+          "h": "What good would look like"
+        },
+        "The remedy is disclosure, and Nvidia should provide it voluntarily. First, the board should publish a summary of the independent committee’s findings when it completes its work, with a firm date. Second, it should say which parts of government it consulted and what assurances it received, so that investors can weigh them. Third, it should set out how its new structure—a separate chair, an interim chief executive who has now returned to the finance job—will work in practice, including who can overrule whom. Harvey Jones, the chair, kept his job. He should use it.",
+        "Congress has a role too, but a narrow one. Three House committees plan to question Mr Huang, and with Democrats taking control of both chambers in January, scrutiny will intensify. Lawmakers should focus on the security question they are equipped to examine—whether a foreign intelligence service sought leverage over the head of a strategic company—rather than turning the hearings into a referendum on the AI boom. Chuck Schumer’s complaint that the reinstatement was rushed is fair. Rushing the hearings would repeat the mistake.",
+        "Investors should draw their own lesson. The episode showed that Nvidia’s value is still bound up with one person: the market lost roughly a seventh of the company’s worth in a day when he was gone and the news was bad, and regained it when he returned. That is a measurable key-person risk, and it should be priced as such. A founder premium that can vanish and reappear within a fortnight is not a moat. It is a single point of failure.",
+        "None of this calls for Mr Huang to leave again. It calls for the board that brought him back to do the slow, unglamorous work it skipped: finish the inquiry, explain its reasoning and build a bench deep enough that the next crisis need not be resolved by the same person it concerns. Nvidia designs chips with redundancy built in so that a single faulty circuit cannot bring down the system. Its board should hold itself to the same standard. ■"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "ITV News: Nvidia board reinstates Jensen Huang as CEO just days after rejecting his offer to return",
+          "url": "https://www.itv.com/news/2026-11-23/nvidia-board-reinstates-jensen-huang-as-ceo",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Yahoo Finance: Nvidia stock has best day since May 2003 after Jensen Huang is reinstated",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "ThePrint, from Reuters: Nvidia’s accounting is a focus of US SEC investigation, sources say",
+          "url": "https://theprint.in/world/nvidias-accounting-is-a-focus-of-us-sec-investigation-sources-say/3104795/",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "The Hill: Nvidia third-quarter earnings",
+          "url": "https://thehill.com/business/6226457-nvidia-q3-earnings-strong/amp/",
+          "date": "2026-11-17"
+        }
+      ],
+      "brief": "Nvidia’s board has brought Jensen Huang back. It should now explain why.",
+      "image": "leader-20261123",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "Explain yourselves"
+    },
+    {
+      "id": "pacing-20261130",
+      "section": "policy",
+      "fly": "AI safety",
+      "title": "Easing off the throttle",
+      "rubric": "Anthropic has postponed training its next model and asked Congress for speed limits. A newly public company is betting that restraint can be good business",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "editionId": "2026-11-30",
+      "kind": "Briefing",
+      "body": [
+        "Eleven days after selling $81bn of shares to the public, Anthropic told its new investors that it would slow down. In an essay published on November 30th, titled “We Must Pace the Frontier, Part 2”, Dario Amodei, the firm’s chief executive, said Anthropic had pushed back the pretraining of its next generation of models from November to January—a delay of at least six weeks—and would extend it if it was not satisfied with its progress on safety and security by then. More than 100 technical staff have been moved to work on alignment, the business of making models behave as intended, and on security. No incident prompted the decision, he wrote. The aim was to meet the company’s “desired safety and security goals” before building something more powerful.",
+        "In the same essay Mr Amodei set out five principles for binding legislation. Laboratories should assess risks before training a frontier model or using it internally. Models should be tested by government or licensed third parties. Evaluators should be embedded inside the companies, with access similar to employees’. There should be a waiting period of 60 to 90 days before a much more capable model can be used to help build its successors. And any federal law should set a floor, not a ceiling, leaving states free to adopt tougher rules in most areas. He rejected a general pause in AI development as unrealistic and harmful.",
+        {
+          "chart": "pace-principles"
+        },
+        {
+          "h": "Why now"
+        },
+        "Three developments in the past fortnight help explain the timing. The first is technical. On November 17th OpenAI released GPT-6.2 Astra, which it said was the first model it had made public that met its own “High” threshold for AI self-improvement (see last week’s Technology section). Anthropic’s proposed waiting period is aimed squarely at that risk: the moment when a model becomes good enough to speed up the building of the next one, and progress could start to feed on itself faster than humans can check it.",
+        "The second is political. Democrats take control of Congress in January after midterm elections in which voters’ hostility to data centres and to AI firms figured prominently. Legislation is coming in some form. By publishing a detailed proposal before the new session, Anthropic hopes to shape it, and to position itself as the industry’s responsible voice when lawmakers write the first drafts. Its insistence that federal rules should not pre-empt tougher state laws puts it at odds with much of the industry, which has lobbied for a single national standard partly to override states such as California and New York.",
+        "The third is commercial, and cuts the other way. Anthropic is now a listed company with a market value of well over $1trn and shareholders who expect growth. On November 24th its shares closed at $81.90, below the $83 offer price for the first time, after falling by nearly 14% during the session. A firm under pressure to justify its valuation has chosen to delay the product cycle on which that valuation rests. Mr Amodei is wagering that investors will see the delay as a sign of discipline rather than weakness.",
+        {
+          "chart": "pace-timeline"
+        },
+        {
+          "h": "Restraint as strategy"
+        },
+        "Sceptics will see self-interest in the proposal, and they have a point. A licensing and testing regime would raise the cost of building frontier models, which would favour incumbents with deep pockets and established safety teams over newcomers. Anthropic is one such incumbent. Embedded government evaluators and mandatory waiting periods would bind its rivals as tightly as itself, removing the competitive cost of its own caution. Unilateral restraint is expensive; restraint imposed on everyone is a level playing field.",
+        "Yet the proposal is costlier to Anthropic than the cynical reading allows. A six-week delay hands time to OpenAI, Google and the Chinese laboratories, none of which has announced a similar pause. Embedded evaluators would see the company’s most sensitive work. And a floor rather than a ceiling invites a patchwork of state rules that a national company must navigate. If the aim were simply to entrench itself, there are cheaper ways.",
+        "The more interesting question is whether a voluntary delay can survive contact with the market. Anthropic’s earlier commitments, such as its responsible-scaling policy, were made as a private company answerable to a small group of investors who had signed up for its mission. Public shareholders have not. The company’s governance includes a trust that helps elect its directors, designed precisely to protect such decisions from short-term pressure. The coming months will show how much protection it offers.",
+        {
+          "h": "What would change"
+        },
+        "If Congress took up Mr Amodei’s principles, the most significant change would be the waiting period. At present, nothing stops a laboratory from putting a newly trained model to work on its own research the day training ends, and that is increasingly how the frontier advances. A 60- to 90-day pause, during which outside testers examine the model, would slow the cycle at exactly the point where acceleration is most worrying. It would also give governments a regular moment of visibility into what the laboratories have built, rather than learning about it from product launches.",
+        "The difficulties are obvious. Defining a “much more capable” model in statute is hard; thresholds based on computing power, used in New York and California, are crude proxies. Licensing third-party testers requires a profession that barely exists. And a regime that binds only American laboratories would do little about rivals elsewhere, although export controls on chips already give Washington leverage over who can train at the frontier.",
+        "None of that makes the proposal frivolous. For two years the debate about AI risk has swung between voluntary pledges that cost nothing and calls for pauses that no one would honour. Mr Amodei has offered something in between: a specific, enforceable brake at the point of greatest danger, accompanied by a costly demonstration that his own company will apply it. Whether rivals follow, and whether shareholders tolerate it, will say a lot about how much the industry really believes its own warnings. ■"
+      ],
+      "sources": [
+        {
+          "title": "CNBC: Anthropic delays pretraining of next AI model until January, Amodei says",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "The Decoder: Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Quartz: Anthropic’s Dario Amodei is calling for AI speed limits and delaying his next model",
+          "url": "https://qz.com/anthropic-amodei-ai-speed-limits-training-delay-113026",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Yahoo News: Anthropic’s Dario Amodei calls for AI safety legislation with five key features",
+          "url": "https://www.yahoo.com/news/politics/articles/anthropics-dario-amodei-calls-ai-221832599.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Bloomberg: Anthropic delays new model, urges rules to slow AI development",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "InsiderFinance: Anthropic shares fall below $83 IPO price, close at $81.90",
+          "url": "https://www.insiderfinance.io/news/anthropic-shares-fall-below-83-ipo-price-close-at-81-90",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Resultsense: OpenAI launches GPT-6.2 Astra and Sol",
+          "url": "https://www.resultsense.com/news/2026-11-18-openai-gpt-6-2-astra-sol-launch/",
+          "date": "2026-11-18"
+        }
+      ],
+      "brief": "Anthropic’s chief executive, Dario Amodei, said on November 30th that the firm had pushed back pretraining of its next model generation from November to January and moved more than 100 staff to safety work. He proposed five principles for AI legislation, including a 60–90-day wait before a much more capable model helps build its successors.",
+      "image": "pacing-20261130",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "The deliberate pause"
+    },
+    {
+      "id": "valiant-20261123",
+      "section": "science",
+      "fly": "Machine mathematics",
+      "title": "Proof pending",
+      "rubric": "An AI model has produced a claimed proof of one of the central problems in theoretical computer science. Nobody has yet checked it",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-30",
+      "kind": "Explainer",
+      "body": [
+        "The paper is 70 pages long, comes with more than 72,000 lines of computer-checked code, and lists a single author: “Claude (Anthropic)”. On November 23rd Anthropic posted it to a public repository under the title “VP ≠ VNP over every field”. If correct, it settles a conjecture made in 1979 by Leslie Valiant, a Harvard computer scientist, which is among the most important open problems in a branch of mathematics called algebraic complexity theory. The repository is unusually candid about the result’s status. “The result was discovered by an internal research Claude model,” it says. Both the paper and the formal proof “were written by AI models, and no human mathematician has checked the proof.”",
+        "That combination—a potentially landmark result, produced by a machine, published before anyone has vetted it—is new. It raises two questions. What exactly is being claimed? And how much can a computer-checked proof be trusted when no human has read it?",
+        {
+          "h": "Counting the cost of polynomials"
+        },
+        "Start with the mathematics. Computer scientists classify problems by how much effort they take to solve. The most famous such question, whether P equals NP, asks whether every problem whose solution can be checked quickly can also be solved quickly. It concerns computations on zeros and ones. Valiant asked an analogous question about polynomials—expressions built by adding and multiplying variables, such as x² + 3xy.",
+        "Any polynomial can be computed by an arithmetic circuit, a recipe of additions and multiplications. VP is the class of families of polynomials that can be computed by circuits of manageable, or “polynomial”, size. VNP is a broader class of polynomials that can be written as large sums over simpler ones. Two polynomials anchor the theory. The determinant of a matrix, taught in school algebra, is in VP: there are efficient ways to compute it. The permanent, which looks almost identical but drops the minus signs, is, over most fields, “complete” for VNP, meaning it is as hard as anything in the class. Valiant conjectured that the permanent requires circuits of super-polynomial size: that VP and VNP are different. Decades of work produced partial results but no proof.",
+        {
+          "chart": "vp-glossary"
+        },
+        {
+          "h": "What would follow"
+        },
+        "A proof would be a major event in the field, rather like a solution to a famous problem in number theory: it would confirm what most specialists already believe while, perhaps more importantly, revealing new techniques. It would not, however, resolve P versus NP. The two are related: under standard assumptions, a strong enough proof that P ≠ NP would imply VP ≠ VNP. The reverse does not hold, so P versus NP would remain open. Nor would it break or strengthen modern cryptography, which rests on different assumptions. The practical significance is theoretical. The symbolic significance, if the proof holds, is that a machine would have settled a question that had resisted human mathematicians for 47 years.",
+        {
+          "h": "Who checks the checker?"
+        },
+        "Here the formal proof matters. Anthropic’s repository includes a version written in Lean 4, a programming language in which mathematical statements and proofs can be checked mechanically. Reports put the formalisation at 324 files and about 72,900 lines. If Lean accepts a proof, every logical step has been verified by a small, trusted program. That is a much stronger guarantee than a human referee can give, which is why mathematicians increasingly use such tools for long or intricate arguments.",
+        "But the guarantee has a gap, and the repository says so. Lean checks that the proof establishes the formal statement. It does not check that the formal statement says what the paper claims. Definitions of VP, VNP, circuits and fields must be translated from mathematical prose into code, and any slip in that translation—a definition that is subtly too strong or too weak—could yield a valid proof of the wrong theorem. Such errors are not hypothetical; they have tripped up human-written formalisations before. Anthropic’s README notes that no machine checks the correspondence. That job falls to people, who must read the formal definitions line by line.",
+        "This is a narrower task than refereeing a 70-page paper, which is the point of formalisation. Experts in algebraic complexity can focus on a few hundred lines of definitions rather than thousands of lines of argument. It is also the kind of task that should be done quickly, before the claim hardens into received wisdom. Until it is, the right description is the one Anthropic itself uses: a claimed proof.",
+        {
+          "h": "A change in how mathematics is done"
+        },
+        "The episode follows a run of machine contributions to mathematics this autumn, from AI systems proving competition problems to Google DeepMind’s formal verification of Signal’s encryption earlier this month. What is different here is the scale of the claim and the absence of humans in the loop. In earlier cases, mathematicians posed the problem, guided the search or checked the result. Here a model appears to have chosen its path through a famous open problem and written up the answer.",
+        "That raises practical questions for the profession. Journals have rules about authorship that assume a human author takes responsibility for the work. Credit, once the proof is checked, will be awkward to assign. And if machines can produce long, formally verified arguments faster than people can audit their definitions, the bottleneck in mathematics shifts from finding proofs to understanding them. That may turn out to be the most lasting consequence of a paper that, for now, nobody has read in full. ■"
+      ],
+      "sources": [
+        {
+          "title": "AI TL;DR: VP ≠ VNP—an internal Claude model claims an algebraic P vs NP proof",
+          "url": "https://ai-tldr.dev/releases/anthropic-claude-vp-vnp-proof/",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Interesting Engineering: Claude claims proof that VP is not VNP, settling Valiant’s conjecture",
+          "url": "https://interestingengineering.com/ai-robotics/claude-proves-vp-not-vnp-valiant-conjecture",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "OfficeChai: Claude claims proof that VP ≠ VNP, the algebraic cousin of P vs NP",
+          "url": "https://officechai.com/ai/claude-vp-vnp-proof-valiant-conjecture-p-vs-np/",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "DataCamp: Anthropic’s Claude claims proof of Valiant’s conjecture (VP vs VNP)",
+          "url": "https://www.datacamp.com/blog/claude-claims-proof-of-valiants-conjecture-vp-vs-vnp",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "L. G. Valiant: Completeness classes in algebra, STOC 1979",
+          "url": "https://dl.acm.org/doi/10.1145/800135.804419",
+          "date": "1979-04-30"
+        }
+      ],
+      "brief": "Anthropic posted a 70-page paper on November 23rd, written by an internal Claude model, claiming to prove that VP ≠ VNP, a central conjecture in algebraic complexity posed by Leslie Valiant in 1979. It comes with a Lean formalisation, but no human mathematician has yet checked the proof.",
+      "image": "valiant-20261123",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "Unchecked brilliance?"
+    },
+    {
+      "id": "ship-20261123",
+      "section": "work",
+      "fly": "Software engineering",
+      "title": "Rubber stamp",
+      "rubric": "Anthropic’s new agents can approve changes to a company’s code, if the company lets them. The question is who signs off on the sign-off",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-30",
+      "kind": "Analysis",
+      "body": [
+        "In most software companies no change reaches the main code base without a second pair of eyes. A colleague reviews the “pull request”, suggests changes and eventually clicks “approve”. On November 23rd Anthropic launched Claude Ship, a set of three agents that can do all of that. Code Review, already on general release, comments on changes. PR Steward fixes failing automated checks and works through reviewers’ feedback. Claude Approvals, the most striking, can approve a change itself. The last two are in beta for Anthropic’s Team and Enterprise customers.",
+        "The approval agent works from a policy file that teams keep alongside their code. A team can insist that a person reviews changes to sensitive files, such as payment logic or security settings, while allowing Claude to sign off routine work. Anthropic suggests running the policy in “observe-only” mode first, to see which changes Claude would have approved, before making its approval a required step. A repository’s existing permissions and branch rules still decide what can be merged.",
+        {
+          "chart": "ship-stats"
+        },
+        "Anthropic’s case rests on its own experience. It says the number of pull requests merged by the team that builds Claude Code more than doubled between June and September, while the share of changes later reverted fell by more than 40%. Those are internal figures, not independently checked, from a team better placed than most to use the tools well. The company also warns that the agents may “miss bugs, security vulnerabilities, or other issues”.",
+        "The bigger change is to accountability. Code review exists partly to catch mistakes and partly to make sure someone other than the author answers for each change. When an agent writes the code and another approves it, the human role shifts from reviewing work to writing the rules under which machines review each other. That is a sensible division of labour for the dull majority of changes. It also means the most important code a team writes may soon be its policy file. ■"
+      ],
+      "sources": [
+        {
+          "title": "The New Stack: Anthropic’s Claude Ship can approve pull requests under team rules",
+          "url": "https://thenewstack.io/anthropic-claude-ship-approvals/",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "ITPro: Anthropic’s new Claude Ship service hands the reins to agents to fix and review code changes",
+          "url": "https://itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "WinBuzzer: Claude Ship can approve GitHub code changes under team rules",
+          "url": "https://winbuzzer.com/2026/11/25/claude-ship-can-approve-github-code-changes-under-team-rules-xcxwbn/",
+          "date": "2026-11-25"
+        }
+      ],
+      "brief": "Anthropic launched Claude Ship on November 23rd, three agents that review, fix and—where a team’s policy file allows—approve changes to its code. Anthropic says merged changes on its Claude Code team more than doubled between June and September while reverts fell by over 40%.",
+      "image": "ship-20261123",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "Approved by Claude"
+    },
+    {
+      "id": "hiring-20261123",
+      "section": "work",
+      "fly": "AI and jobs",
+      "title": "Not fired, not hired",
+      "rubric": "Interviews at 58 companies find AI is rarely costing people their jobs. It is costing some people the chance of one",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-30",
+      "kind": "Analysis",
+      "body": [
+        "Statistics on AI and employment tend to come from surveys of thousands of workers or tallies of announced lay-offs. A study published by Anthropic’s economists on November 23rd took a slower route. Nathan Wilmers, Maxim Massenkoff and Peter McCrory conducted 66 face-to-face interviews at 58 businesses, from structural engineers and dentists to accountants, law firms, hedge funds, a property manager and a trucking company, and asked what AI had actually changed.",
+        "The headline finding is reassuring for incumbents. Only two of the 58 firms said AI had entirely eliminated a position and cost someone a job. The less reassuring finding is about who never gets through the door. Around two-thirds of the firms said AI had reduced their hiring. Nine described cutting contractors, often offshore. For most, the main benefit was producing more with the same staff rather than doing the same with fewer.",
+        {
+          "chart": "hiring-stats"
+        },
+        "That pattern fits other research suggesting that, so far, AI’s effect on employment has fallen mainly on young people trying to enter exposed occupations rather than on those already in them. Firms find it easier to leave a vacancy unfilled, or not to renew an outsourcing contract, than to dismiss an employee whose knowledge of the business is hard to replace. The costs fall on people who are invisible in a company’s head count: the graduate who was never interviewed, the overseas contractor whose project was not renewed.",
+        "The authors are clear about the limits. The firms are not a random or representative sample, the interviews were anonymous, and they were conducted by a company that sells AI—some of the businesses were its own customers. But qualitative work of this kind captures something large surveys miss: the mechanism. AI is not, for now, arriving as a wave of redundancies. It is arriving as a hiring freeze, which is quieter, harder to measure and easier for politicians to overlook. ■"
+      ],
+      "sources": [
+        {
+          "title": "Runtime Wire: Anthropic interviews at 58 companies find AI cutting hiring and offshore contractors, with few layoffs",
+          "url": "https://runtimewire.com/article/anthropic-interviews-at-58-companies-find-ai-cutting-hiring-and-offshore",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Let’s Data Science: Anthropic interviews 58 companies on how AI reshapes work",
+          "url": "https://letsdatascience.com/news/anthropic-interviews-58-companies-on-how-ai-reshapes-work-d1be10cd",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "AI Weekly: Anthropic economics study of 58 firms finds few AI-driven layoffs but two-thirds slowed hiring",
+          "url": "https://aiweekly.co/alerts/anthropic-economics-study-of-58-firms-finds-few-ai-driven-layoffs-but-two",
+          "date": "2026-11-23"
+        }
+      ],
+      "brief": "Anthropic economists published interviews with 58 firms on November 23rd. Only two said AI had eliminated a position and cost someone a job, but about two-thirds said it had reduced hiring, and nine had cut contractors, often offshore. The sample is not representative.",
+      "image": "hiring-20261123",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "The quiet squeeze"
+    },
+    {
+      "id": "decart-20261123",
+      "section": "business",
+      "fly": "Amazon and AI chips",
+      "title": "Tuning up",
+      "rubric": "Amazon is paying a reported $7.5bn for a startup’s software. The prize is getting more out of its own chips",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-23",
+      "editionId": "2026-11-30",
+      "kind": "Analysis",
+      "body": [
+        "Amazon rarely spends billions on software it does not sell. On November 23rd it said it had agreed to acquire the technology behind the Decart Optimization Stack, software developed by Decart, an Israeli AI startup, and to hire its three co-founders along with its researchers and engineers. Amazon did not disclose the price; Bloomberg put it at about $7.5bn. The deal is subject to regulatory approval.",
+        "Notably, Amazon is not buying Decart’s best-known products, AI models that edit live video and simulate real-world physics. It wants the plumbing: software that makes AI models run faster and more cheaply on a given chip. Amazon plans to use it to improve the performance of Trainium, the AI chips it designs for its cloud. Decart had earlier held talks to sell itself to Anthropic for about $6bn, according to Bloomberg, before Anthropic walked away in September.",
+        {
+          "chart": "decart-stats"
+        },
+        "The logic is the same one that has made Nvidia so hard to dislodge. Its advantage lies not only in its chips but in CUDA, the software layer that lets programmers get the most out of them, refined over nearly two decades. Rival chips often look competitive on paper and disappoint in practice because the software is immature. Every percentage point of efficiency Amazon can squeeze out of Trainium reduces what it must pay Nvidia, and makes its own chips more attractive to customers such as Anthropic, its largest AI partner.",
+        "The timing is apt. Nvidia’s turbulent month, with its boss’s departure and return and a reported SEC inquiry, reminded every cloud provider of the risk of depending on a single supplier. Amazon, Google and Microsoft all design their own chips; none has matched Nvidia’s software. Buying a team that has spent years on exactly that problem is a faster route than growing one, if the regulators allow it. ■"
+      ],
+      "sources": [
+        {
+          "title": "Ynet: Amazon inks reported $7.5bn deal for Israeli AI startup Decart’s technology",
+          "url": "https://www.ynetnews.com/business/article/s1adklfyme",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Chain Store Age: It’s official—Amazon acquires technology of AI start-up Decart",
+          "url": "https://chainstoreage.com/its-official-amazon-acquires-technology-ai-start-decart",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "HotHardware: Amazon makes $7.5bn bet on Decart tech to break Nvidia’s AI grip",
+          "url": "https://hothardware.com/news/amazon-makes-75-billion-bet-on-decart-tech-to-break-nvidias-ai-grip",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "American Bazaar: Amazon’s Decart acquisition aims to narrow AI chip gap with Nvidia",
+          "url": "https://americanbazaaronline.com/2026/11/24/amazons-decart-acquisition-aims-to-narrow-ai-chip-gap-with-nvidia-493051/",
+          "date": "2026-11-24"
+        }
+      ],
+      "brief": "Amazon agreed on November 23rd to acquire the technology behind Decart’s optimisation software and hire its founders and engineers, in a deal Bloomberg valued at about $7.5bn. Amazon wants it to make its Trainium AI chips run faster. Decart’s video models are not included.",
+      "image": "decart-20261123",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "Squeezing silicon"
+    },
+    {
+      "id": "starmind-20261125",
+      "section": "technology",
+      "fly": "Computing in orbit",
+      "title": "Cloud nine",
+      "rubric": "America’s telecoms regulator has authorised SpaceX to launch up to 1m satellites to serve as data centres. Building them is another matter",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-25",
+      "editionId": "2026-11-30",
+      "kind": "Analysis",
+      "body": [
+        "There are more than 10,000 working satellites in orbit today, most of them belonging to SpaceX’s Starlink network. On November 25th the Federal Communications Commission authorised the company to deploy up to 1m more. The satellites would form Starmind, a constellation of orbiting data centres for AI. The FCC called it the first approval of its kind.",
+        "The authorisation comes with conditions and long deadlines. SpaceX must have at least one authorised satellite in its assigned orbit by November 25th 2033, further shares of the total by 2035 and 2038, and the full constellation by 2040. It may not deploy satellites above 600km until it files an additional plan to limit orbital debris. Some frequency bands may be used only on a non-interference basis. Amazon’s satellite business, Viasat and the American Astronomical Society all objected, citing interference, congestion and the effect on astronomy.",
+        {
+          "chart": "starmind-timeline"
+        },
+        "The appeal of computing in orbit follows from this month’s other news. The International Energy Agency said on November 19th that grid connections, not power generation, are the main brake on new data centres on Earth. In space, sunlight is abundant and there is no queue for a substation. The drawbacks are just as real. Shedding heat in a vacuum is difficult, radiation degrades chips, repairs are impossible and every kilogram must be launched.",
+        "SpaceX says it plans to begin launching Starmind satellites in 2027, and has itself stressed that the 1m figure is an authorisation, not a promise. Analysts consider orbiting data centres technically and economically unproven. What the FCC has granted is an option: spectrum and orbital rights that rivals do not have, valid for 14 years. In an industry where access to power has become the scarcest resource, an option on the sky may be worth having even if most of it is never used. ■"
+      ],
+      "sources": [
+        {
+          "title": "Al Jazeera: US grants SpaceX approval for 1 million space data centres",
+          "url": "https://aljazeera.com/news/2026/11/25/us-grants-spacex-approval-for-1-million-space-data-centres",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Via Satellite: FCC approves SpaceX’s 1-million-satellite orbital data-centre constellation",
+          "url": "https://satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "GeekWire: FCC clears SpaceX for a million satellites for its Starmind data-centre network",
+          "url": "https://www.geekwire.com/2026/fcc-clears-spacex-million-satellites-starmind-data-center/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "TechRepublic: FCC clears SpaceX’s million-satellite AI plan. What has to happen next?",
+          "url": "https://www.techrepublic.com/article/news-spacex-starmind-fcc-orbital-ai-satellites/",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "IEA: Key Questions on Energy and AI, executive summary",
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+          "date": "2026-11-19"
+        }
+      ],
+      "brief": "The FCC authorised SpaceX on November 25th to deploy up to 1m satellites for Starmind, a planned network of orbiting AI data centres. The full constellation is due by 2040; launches are planned from 2027. Rivals and astronomers objected.",
+      "image": "starmind-20261125",
+      "minutes": 2,
+      "format": "news-analysis",
+      "printHeadline": "Servers in the sky"
+    },
+    {
+      "id": "leader-20261130",
+      "section": "leaders",
+      "fly": "Regulating frontier AI",
+      "title": "Speed limits",
+      "rubric": "Anthropic is right that frontier AI needs a brake. Congress, not one company, should install it",
+      "date": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "editionId": "2026-11-30",
+      "kind": "Leader",
+      "body": [
+        "It is rare for a company to tell its shareholders, less than a fortnight after they bought in, that it will slow down. Yet that is what Anthropic did on November 30th. Dario Amodei, its boss, announced that the firm had postponed training its next generation of models by at least six weeks, moved more than 100 engineers onto safety and security, and asked Congress to impose rules that would bind the whole industry (see Policy section). His proposals include mandatory testing of frontier models and a waiting period of 60 to 90 days before a much more capable model may be used to help build its successors.",
+        "Sceptics are entitled to some cynicism. Rules that raise the cost of building frontier models suit incumbents, and Anthropic is one. A firm that has just raised more than $100bn can afford licensed testers and embedded government evaluators more easily than a startup can. And there is an obvious commercial logic in turning a costly unilateral pause into an obligation shared with rivals.",
+        "But the substance of the proposal stands on its own, and much of it is right. The case rests on a development that was hypothetical a year ago and is now in a product’s documentation. On November 17th OpenAI said its new model was the first it had released that met its own “High” threshold for AI self-improvement. Laboratories now routinely use their models to write code, run experiments and debug the training of their successors. That loop is where progress is fastest and oversight weakest. A model that accelerates the building of the next one shortens the time in which anyone, inside or outside the company, can notice that something has gone wrong.",
+        {
+          "h": "A pause with a purpose"
+        },
+        "A waiting period aimed at that loop is a better idea than the alternatives on offer. General moratoriums on AI development, demanded by protesters outside laboratories this month, are unenforceable and would penalise beneficial uses along with dangerous ones. Voluntary pledges, the industry’s preferred tool, cost nothing until they bind, and then tend to be revised. A specific, time-limited brake at the moment a substantially more capable model is first put to work on AI research is narrow enough to be practical and targeted at the risk that matters most. During the pause, outside testers would examine the model and governments would learn what had been built before it was used to build something else.",
+        "The details will be hard. “Much more capable” must be defined in law, and compute thresholds of the sort used in New York and California are crude proxies for capability. Licensed third-party testers do not yet exist in sufficient numbers; government must fund the training and accreditation of a new profession, and pay enough to keep it independent of the firms it audits. Embedded evaluators must be protected from both capture and leaks. None of this is beyond the wit of legislators who have built inspection regimes for aircraft, drugs and nuclear plants.",
+        "The industry will warn that any delay hands an advantage to China. The risk is real but overstated. Chinese laboratories still depend on advanced chips they cannot freely buy, and a pause measured in weeks, applied at one specific stage, is a small price for knowing what a new model can do before it is set to work improving itself.",
+        {
+          "h": "Floors, not ceilings"
+        },
+        "Mr Amodei’s most contentious principle is that federal law should set a minimum, not a maximum, leaving states free to go further. Much of the industry wants the opposite: one national rule that overrides California, New York and the rest. On this he is mostly right. States have been the laboratories of AI policy precisely because Congress has done nothing; pre-emption would reward that inaction. A federal floor should cover the frontier risks that cross state lines—testing, waiting periods, incident reporting—while leaving states room on matters such as employment and consumer protection, where local experiments are useful.",
+        "The new Democratic majority that takes office in January has a chance to act. It should resist two temptations. One is to treat AI legislation as a vehicle for every grievance about the technology, from data centres to deepfakes, producing a bill too sprawling to pass. The other is to wait for an incident. Rules written after a disaster tend to be hasty and punitive. Rules written now, with a leading developer volunteering the outline, can be proportionate.",
+        "International co-ordination matters too. A brake that applies only to American laboratories would slow them while rivals elsewhere press on. But Washington is not powerless: export controls on advanced chips already shape who can train at the frontier, and allies in Britain, the EU and Japan have testing institutes of their own. A common waiting period among the countries that control the supply chain would cover most of the world’s frontier development.",
+        "Finally, Anthropic’s shareholders face a test of their own. They bought into a company whose governance was designed to protect safety decisions from short-term pressure. Its shares have already dipped below the offer price. If investors punish it for keeping its word, every other laboratory will draw the obvious conclusion. Mr Amodei has put his firm’s money where its mouth is. It is now up to Congress to make restraint the rule, rather than a competitive handicap for those who choose it. ■"
+      ],
+      "sources": [
+        {
+          "title": "CNBC: Anthropic delays pretraining of next AI model until January, Amodei says",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Yahoo News: Anthropic’s Dario Amodei calls for AI safety legislation with five key features",
+          "url": "https://www.yahoo.com/news/politics/articles/anthropics-dario-amodei-calls-ai-221832599.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "The Decoder: Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Resultsense: OpenAI launches GPT-6.2 Astra and Sol",
+          "url": "https://www.resultsense.com/news/2026-11-18-openai-gpt-6-2-astra-sol-launch/",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "InsiderFinance: Anthropic shares fall below $83 IPO price, close at $81.90",
+          "url": "https://www.insiderfinance.io/news/anthropic-shares-fall-below-83-ipo-price-close-at-81-90",
+          "date": "2026-11-24"
+        }
+      ],
+      "brief": "Anthropic is right that frontier AI needs a brake. Congress, not one company, should install it.",
+      "image": "leader-20261130",
+      "minutes": 4,
+      "format": "long-read",
+      "printHeadline": "Who holds the brake"
     }
   ],
   "briefs": [
@@ -4466,6 +5349,188 @@ NB.aiArticles={
         "date": "2026-11-12"
       },
       "lead": "Nvidia named"
+    },
+    {
+      "id": "b-reinstated-20261123",
+      "articleId": "reinstated-20261123",
+      "date": "2026-11-23",
+      "headline": "Huang returns to Nvidia",
+      "text": "Nvidia’s board unanimously reinstated Jensen Huang as president, chief executive and director on November 23rd, 12 days after he resigned. It said senior US officials had advised it that his return posed no national-security risk. An inquiry into reports that he was targeted by foreign intelligence continues.",
+      "source": {
+        "title": "Nvidia: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+        "date": "2026-11-23"
+      },
+      "lead": "Nvidia’s board"
+    },
+    {
+      "id": "b-reinstated-20261117-q3",
+      "articleId": "reinstated-20261123",
+      "date": "2026-11-17",
+      "headline": "A record quarter, minus China",
+      "text": "Nvidia reported quarterly revenue of about $115.8bn on November 17th, up by 103% on a year earlier, and guided for about $130bn next quarter. Its interim chief executive said it had stopped shipping licensed Hopper chips to China, which brought in $2.4bn in the quarter.",
+      "source": {
+        "title": "The Hill: Nvidia third-quarter earnings",
+        "url": "https://thehill.com/business/6226457-nvidia-q3-earnings-strong/amp/",
+        "date": "2026-11-17"
+      },
+      "lead": "Nvidia reported"
+    },
+    {
+      "id": "b-reinstated-20261120-sec",
+      "articleId": "reinstated-20261123",
+      "date": "2026-11-20",
+      "headline": "Regulators look at Nvidia’s books",
+      "text": "Reuters reported on November 20th that SEC enforcement staff are examining potential accounting issues at Nvidia. Its shares fell by about 14% that day and the Nasdaq by 5.3%, erasing its gains for 2026. Nvidia did not comment; the SEC declined to.",
+      "source": {
+        "title": "ThePrint, from Reuters: Nvidia’s accounting is a focus of US SEC investigation, sources say",
+        "url": "https://theprint.in/world/nvidias-accounting-is-a-focus-of-us-sec-investigation-sources-say/3104795/",
+        "date": "2026-11-20"
+      },
+      "lead": "Reuters reported"
+    },
+    {
+      "id": "b-listing-20261119",
+      "articleId": "listing-20261119",
+      "date": "2026-11-19",
+      "headline": "Anthropic’s record listing",
+      "text": "Anthropic priced its IPO at $83 a share, above its range, raising $81.3bn—the most ever. A $26bn placement with chip and cloud firms took the total to about $107bn. Its shares opened on Nasdaq on November 19th at $111.50 and closed at $97.17.",
+      "source": {
+        "title": "Boston Globe: Anthropic sells $81.3bn worth of shares in world’s largest IPO",
+        "url": "https://www.bostonglobe.com/2026/11/19/business/anthropic-sells-813-billion-worth-shares-worlds-largest-ipo/",
+        "date": "2026-11-19"
+      },
+      "lead": "Anthropic priced"
+    },
+    {
+      "id": "b-astra-20261117",
+      "articleId": "astra-20261117",
+      "date": "2026-11-17",
+      "headline": "OpenAI crosses its own line",
+      "text": "OpenAI launched GPT-6.2 Astra and Sol on November 17th. Its system card says Astra is the first model it has released at the “High” threshold for AI self-improvement under its safety framework. Astra’s token prices were cut by 20%.",
+      "source": {
+        "title": "Resultsense: OpenAI launches GPT-6.2 Astra and Sol",
+        "url": "https://www.resultsense.com/news/2026-11-18-openai-gpt-6-2-astra-sol-launch/",
+        "date": "2026-11-18"
+      },
+      "lead": "OpenAI launched"
+    },
+    {
+      "id": "b-iea-20261119",
+      "articleId": "iea-20261119",
+      "date": "2026-11-19",
+      "headline": "Data centres’ power bill doubles",
+      "text": "The International Energy Agency said on November 19th that data centres’ electricity demand rose by 17% in 2025 and will roughly double to about 1,000 terawatt-hours by 2030. It now tracks 93 large AI sites by satellite and says grid connections are the main constraint.",
+      "source": {
+        "title": "IEA: Key Questions on Energy and AI, executive summary",
+        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+        "date": "2026-11-19"
+      },
+      "lead": "The International Energy Agency"
+    },
+    {
+      "id": "b-agent365-20261117",
+      "articleId": "agent365-20261117",
+      "date": "2026-11-17",
+      "headline": "Microsoft counts its agents",
+      "text": "Satya Nadella said at Microsoft’s Ignite conference on November 17th that 50m AI agents are registered in Agent 365. New features let firms register agents built on rival platforms and detect coding agents installed on employees’ computers without approval.",
+      "source": {
+        "title": "Microsoft Tech Community: What’s new in Microsoft Agent 365, Ignite 2026",
+        "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+        "date": "2026-11-17"
+      },
+      "lead": "Satya Nadella"
+    },
+    {
+      "id": "b-pacing-20261130",
+      "articleId": "pacing-20261130",
+      "date": "2026-11-30",
+      "headline": "Anthropic taps the brakes",
+      "text": "Dario Amodei said on November 30th that Anthropic had pushed back pretraining of its next model generation from November to January and moved more than 100 staff to safety and security. He urged Congress to require outside testing and a 60–90-day wait before much more capable models help build their successors.",
+      "source": {
+        "title": "CNBC: Anthropic delays pretraining of next AI model until January, Amodei says",
+        "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+        "date": "2026-11-30"
+      },
+      "lead": "Dario Amodei"
+    },
+    {
+      "id": "b-pacing-20261124-shares",
+      "articleId": "pacing-20261130",
+      "date": "2026-11-24",
+      "headline": "Shares dip below the offer",
+      "text": "Anthropic’s shares closed at $81.90 on November 24th, below their $83 offer price for the first time since listing on November 19th. They had fallen by nearly 14% during the session, to just above $75.",
+      "source": {
+        "title": "InsiderFinance: Anthropic shares fall below $83 IPO price, close at $81.90",
+        "url": "https://www.insiderfinance.io/news/anthropic-shares-fall-below-83-ipo-price-close-at-81-90",
+        "date": "2026-11-24"
+      },
+      "lead": "Anthropic’s shares"
+    },
+    {
+      "id": "b-valiant-20261123",
+      "articleId": "valiant-20261123",
+      "date": "2026-11-23",
+      "headline": "A machine’s claimed proof",
+      "text": "Anthropic posted a 70-page paper on November 23rd, written by an internal Claude model, claiming that VP ≠ VNP, a central conjecture in algebraic complexity theory from 1979. It comes with about 72,900 lines of Lean code, but no human mathematician has yet checked it.",
+      "source": {
+        "title": "AI TL;DR: VP ≠ VNP—an internal Claude model claims an algebraic P vs NP proof",
+        "url": "https://ai-tldr.dev/releases/anthropic-claude-vp-vnp-proof/",
+        "date": "2026-11-23"
+      },
+      "lead": "Anthropic posted"
+    },
+    {
+      "id": "b-ship-20261123",
+      "articleId": "ship-20261123",
+      "date": "2026-11-23",
+      "headline": "Agents that approve code",
+      "text": "Anthropic launched Claude Ship on November 23rd, three agents that review code changes, fix failing checks and, where a team’s policy allows, approve changes themselves. The approval and repair agents are in beta for business customers.",
+      "source": {
+        "title": "The New Stack: Anthropic’s Claude Ship can approve pull requests under team rules",
+        "url": "https://thenewstack.io/anthropic-claude-ship-approvals/",
+        "date": "2026-11-23"
+      },
+      "lead": "Anthropic launched"
+    },
+    {
+      "id": "b-hiring-20261123",
+      "articleId": "hiring-20261123",
+      "date": "2026-11-23",
+      "headline": "Fewer hires, few firings",
+      "text": "Interviews by Anthropic economists at 58 firms, published on November 23rd, found only two where AI had eliminated a job and cost someone their position. About two-thirds said AI had reduced hiring; nine had cut contractors, often offshore.",
+      "source": {
+        "title": "Runtime Wire: Anthropic interviews at 58 companies find AI cutting hiring and offshore contractors, with few layoffs",
+        "url": "https://runtimewire.com/article/anthropic-interviews-at-58-companies-find-ai-cutting-hiring-and-offshore",
+        "date": "2026-11-23"
+      },
+      "lead": "Interviews by Anthropic economists"
+    },
+    {
+      "id": "b-decart-20261123",
+      "articleId": "decart-20261123",
+      "date": "2026-11-23",
+      "headline": "Amazon buys a speed-up",
+      "text": "Amazon agreed on November 23rd to acquire the technology behind Decart’s AI optimisation software and hire its founders, in a deal Bloomberg valued at about $7.5bn. Amazon aims to improve its Trainium chips. The deal needs regulatory approval.",
+      "source": {
+        "title": "Ynet: Amazon inks reported $7.5bn deal for Israeli AI startup Decart’s technology",
+        "url": "https://www.ynetnews.com/business/article/s1adklfyme",
+        "date": "2026-11-23"
+      },
+      "lead": "Amazon agreed"
+    },
+    {
+      "id": "b-starmind-20261125",
+      "articleId": "starmind-20261125",
+      "date": "2026-11-25",
+      "headline": "Data centres in orbit, on paper",
+      "text": "The FCC authorised SpaceX on November 25th to deploy up to 1m satellites for Starmind, a planned constellation of orbiting AI data centres, with the full network due by 2040. SpaceX plans first launches in 2027.",
+      "source": {
+        "title": "Al Jazeera: US grants SpaceX approval for 1 million space data centres",
+        "url": "https://aljazeera.com/news/2026/11/25/us-grants-spacex-approval-for-1-million-space-data-centres",
+        "date": "2026-11-25"
+      },
+      "lead": "The FCC"
     }
   ]
 };
